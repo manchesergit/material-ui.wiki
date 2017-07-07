@@ -8,3 +8,4 @@ In no particular order :
 * [linter-eslint](https://atom.io/packages/linter-eslint) - linter to ensure you don't do something daft and fail tests
 * [platformio-ide-terminal](https://atom.io/packages/platformio-ide-terminal) - open a terminal window in atom so you don't have to juggle more applications
 * [colorblind-wombat-dark-syntax](https://atom.io/themes/colorblind-wombat-dark-syntax) - better contrast dark theme for the colour blind _cough_
+* [editorconfig](https://atom.io/packages/editorconfig) - auto config your editor based on the setting provided in .editorconfig (really handy for making sure everyone works to the same settings)
