@@ -10,5 +10,5 @@ for Firefox the following plugins are useful :
 * [WAVE](https://addons.mozilla.org/en-US/firefox/addon/wave-accessibility-tool)
 
 
-Specs for the web accessibility can be found at the [W3C Accessibility Initiative](https://www.w3.org/WAI/intro/wcag.php) and [W3C Aria](https://www.w3.org/TR/wai-aria/) 
-Its also probably good to have a look at [this blog post by WebAIM](http://webaim.org/blog/aria-cause-solution/)
+Specs for the web accessibility can be found at the [W3C Accessibility Initiative](https://www.w3.org/WAI/intro/wcag.php) and [W3C Aria](https://www.w3.org/TR/wai-aria/).
+Its also probably good to have a look at [this blog post by WebAIM](http://webaim.org/blog/aria-cause-solution/).
